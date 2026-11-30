@@ -21,6 +21,7 @@ We are committed to protecting the beaches, reefs, and communities of Utila, Hon
 ## Tech Stack
 
 - **Framework:** [Astro](https://astro.build/) (static site generation with shared layout components)
+- **Hosting:** [Vercel](https://vercel.com/) (auto-deployed on every push to `main`)
 - **Backend & Auth:** [Supabase](https://supabase.com/) (`utila` schema for `cleanups`, `waste_breakdown`, `site_settings`, and `instagram_posts`)
 - **Styling & Icons:** Custom responsive CSS (`public/style.css`) and Ionicons
 
@@ -29,3 +30,13 @@ We are committed to protecting the beaches, reefs, and communities of Utila, Hon
 ```bash
 npm install
 npm run dev
+```
+
+## Deployment
+
+The site is hosted on **Vercel** and auto-deploys on every push to `main`
+(`npm run build` outputs the static site to `dist/`, which Vercel serves
+directly). `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` are managed in
+Vercel's Project Settings → Environment Variables; for local development,
+set the same values in a `.env` file (see `src/scripts/supabase.js`, which
+also accepts `PUBLIC_SUPABASE_URL`/`PUBLIC_SUPABASE_ANON_KEY` as a fallback).

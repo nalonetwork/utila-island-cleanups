@@ -5,8 +5,8 @@ Guidance for Claude Code (and other contributors) working in this repository.
 ## Project overview
 
 This is an **Astro static site** for Utila Island Cleanups
-(www.utilaislandcleanups.org), deployed via **GitHub Pages** (see
-`public/CNAME`).
+(www.utilaislandcleanups.org), deployed via **Vercel** (auto-deployed on
+every push to `main`).
 
 Routes are `.astro` files under `src/pages/` built on a shared
 `Layout.astro` + `Navbar.astro`/`Footer.astro` component set, producing
@@ -37,11 +37,14 @@ Key files:
   absolute path** (e.g. `/UICsquare.png`) — a relative path breaks once
   the route is nested under a clean-URL directory (`/about/index.html`).
 - `astro.config.mjs` — static output config; `vite.envPrefix` is set to
-  `['VITE_', 'PUBLIC_']` so the existing `VITE_SUPABASE_*` env vars in
-  `.env.local` keep working without renaming to `PUBLIC_*`
-- `.github/workflows/deploy.yml` — builds and deploys `dist/` to GitHub
-  Pages on push to `main` (unchanged by the Astro migration — `npm run
-  build` still outputs to `dist/`)
+  `['VITE_', 'PUBLIC_']` so Supabase env vars work under either the
+  `VITE_SUPABASE_*` or `PUBLIC_SUPABASE_*` naming convention, whichever is
+  configured in Vercel
+- Hosting is on **Vercel**, which builds and deploys `dist/` on every push
+  to `main` (no GitHub Actions workflow — Vercel's own Git integration
+  handles the build/deploy). `VITE_SUPABASE_URL` and
+  `VITE_SUPABASE_ANON_KEY` are managed in Vercel's Environment Variables,
+  not in a committed workflow file.
 
 ## Development commands
 
@@ -71,4 +74,5 @@ is responsive.
   `about.html`); asset `src`/`href` values must be root-absolute (see
   `public/` note above).
 - `main` is the single active branch and reflects the live production
-  site, deployed on every push — commit and push directly to `main`.
+  site, auto-deployed by Vercel on every push — commit and push directly
+  to `main`.
