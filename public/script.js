@@ -63,7 +63,19 @@ document.addEventListener('DOMContentLoaded', () => {
     // Apply the saved/detected language on load
     updateContent(currentLang);
 
-    // --- 3. LIVE DATA ---
+    // --- 3. ADVISORY BOARD TOGGLE LOGIC ---
+    const advisoryToggles = document.querySelectorAll('.advisory-card > .advisory-pill');
+    advisoryToggles.forEach(toggle => {
+        toggle.addEventListener('click', () => {
+            const panel = document.getElementById(toggle.getAttribute('aria-controls'));
+            if (!panel) return;
+            const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded', String(!isOpen));
+            panel.hidden = isOpen;
+        });
+    });
+
+    // --- 4. LIVE DATA ---
     // Animate counters from their current (static fallback) data-target values.
     // src/live-counters.js fetches live totals from Supabase and, once loaded,
     // updates the data-target attributes and re-triggers initCounters().

@@ -133,11 +133,44 @@ import Footer from '../components/Footer.astro';
     <h3 class="team-subheading" data-en="Advisory Board of Directors" data-es="Junta Asesora de Directores" data-fr="Conseil consultatif d'administration">Advisory Board of Directors</h3>
 
     <div class="advisory-grid">
-        <span class="advisory-pill">Mariana</span>
+        <div class="advisory-card">
+            <button type="button" class="advisory-pill" aria-expanded="false" aria-controls="advisory-panel-mariana">Mariana</button>
+            <div class="advisory-panel" id="advisory-panel-mariana" hidden>
+                <p class="team-bio" data-en="Marine Biologist, Shark Safety Diver, & mother of the most beautiful Aussies. Her experience in non-profit organizations working with Great White Sharks, Whalesharks, Mantas, and Seabird rehabilitation brings a great deal of expertise to our team."
+                   data-es="Bióloga marina, buceadora de seguridad con tiburones y madre de los Pastores Australianos más hermosos. Su experiencia en organizaciones no lucrativas trabajando con tiburones blancos, tiburones ballena, mantarrayas y rehabilitación de aves marinas aporta un gran nivel de experiencia a nuestro equipo."
+                   data-fr="Biologiste marine, plongeuse de sécurité pour requins et mère des plus beaux Bergers australiens. Son expérience au sein d'organisations à but non lucratif travaillant avec les grands requins blancs, les requins-baleines, les raies manta et la réhabilitation des oiseaux marins apporte une grande expertise à notre équipe.">
+                   Marine Biologist, Shark Safety Diver, & mother of the most beautiful Aussies. Her experience in non-profit organizations working with Great White Sharks, Whalesharks, Mantas, and Seabird rehabilitation brings a great deal of expertise to our team.
+                </p>
+                <span class="team-highlight" data-en="📍 Oahu, Hawaii" data-es="📍 Oahu, Hawái" data-fr="📍 Oahu, Hawaï">📍 Oahu, Hawaii</span>
+            </div>
+        </div>
+
         <span class="advisory-pill">Sergio</span>
         <span class="advisory-pill">Tenille</span>
-        <span class="advisory-pill">Joey</span>
-        <span class="advisory-pill">Casey</span>
+
+        <div class="advisory-card">
+            <button type="button" class="advisory-pill" aria-expanded="false" aria-controls="advisory-panel-joey">Joey</button>
+            <div class="advisory-panel" id="advisory-panel-joey" hidden>
+                <p class="team-bio" data-en="Captain Extraordinaire! Captain Joe was born and raised in Utila (he's also Sabina's hubby), and is the logistical brain behind the garbage hotspots that aren't accessible by land. His experience as a captain and lifelong islander helps us plan cleanups in these hard-to-reach areas."
+                   data-es="¡Capitán extraordinario! El Capitán Joe nació y se crió en Utila (también es el esposo de Sabina), y es el cerebro logístico detrás de los puntos críticos de basura que no son accesibles por tierra. Su experiencia como capitán e isleño de toda la vida nos ayuda a planificar limpiezas en estas áreas de difícil acceso."
+                   data-fr="Capitaine extraordinaire ! Le capitaine Joe est né et a grandi à Utila (il est aussi le mari de Sabina), et c'est le cerveau logistique derrière les points chauds de déchets inaccessibles par voie terrestre. Son expérience de capitaine et d'insulaire de toujours nous aide à planifier des nettoyages dans ces zones difficiles d'accès.">
+                   Captain Extraordinaire! Captain Joe was born and raised in Utila (he's also Sabina's hubby), and is the logistical brain behind the garbage hotspots that aren't accessible by land. His experience as a captain and lifelong islander helps us plan cleanups in these hard-to-reach areas.
+                </p>
+                <span class="team-highlight" data-en="📍 Utila, Honduras" data-es="📍 Utila, Honduras" data-fr="📍 Utila, Honduras">📍 Utila, Honduras</span>
+            </div>
+        </div>
+
+        <div class="advisory-card">
+            <button type="button" class="advisory-pill" aria-expanded="false" aria-controls="advisory-panel-casey">Casey</button>
+            <div class="advisory-panel" id="advisory-panel-casey" hidden>
+                <p class="team-bio" data-en="Marine macro-life nerd, underwater photographer, and Divemaster. Her expertise in marketing, branding, and communications will help us reach new horizons."
+                   data-es="Apasionada de la macrovida marina, fotógrafa submarina y Divemaster. Su experiencia en marketing, branding y comunicaciones nos ayudará a alcanzar nuevos horizontes."
+                   data-fr="Passionnée de macro-vie marine, photographe sous-marine et Divemaster. Son expertise en marketing, image de marque et communication nous aidera à atteindre de nouveaux horizons.">
+                   Marine macro-life nerd, underwater photographer, and Divemaster. Her expertise in marketing, branding, and communications will help us reach new horizons.
+                </p>
+                <span class="team-highlight" data-en="📍 Utila, Honduras" data-es="📍 Utila, Honduras" data-fr="📍 Utila, Honduras">📍 Utila, Honduras</span>
+            </div>
+        </div>
     </div>
 </section>
 

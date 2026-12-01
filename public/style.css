@@ -1901,6 +1901,38 @@ body {
     font-weight: 600;
 }
 
+.advisory-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.advisory-card > .advisory-pill {
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.advisory-card > .advisory-pill:hover,
+.advisory-card > .advisory-pill[aria-expanded="true"] {
+    background: var(--bright-blue);
+    color: white;
+}
+
+.advisory-panel {
+    margin-top: 15px;
+    max-width: 280px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.advisory-panel .team-bio {
+    margin-bottom: 12px;
+}
+
 @media (max-width: 600px) {
     .team-grid {
         grid-template-columns: 1fr;
